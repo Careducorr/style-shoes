@@ -1,0 +1,797 @@
+/* ==================================================
+   CONTAINER PRINCIPAL
+================================================== */
+
+.cadastrar-quantidade {
+
+    width: 90%;
+    max-width: 900px;
+
+    margin: 30px auto 50px;
+
+    color: #f5f5f5;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   CABEÇALHO
+================================================== */
+
+.cabecalho-cadastrar-quantidade {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==================================================
+   TÍTULO
+================================================== */
+
+.cabecalho-cadastrar-quantidade h2 {
+
+    margin: 0;
+
+    text-align: center;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: #f5f5f5;
+}
+
+
+/* ==================================================
+   BOTÃO VOLTAR
+================================================== */
+
+.botao-voltar-cadastrar-quantidade {
+
+    position: absolute;
+
+    left: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #f5f5f5;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    padding: 8px 12px;
+
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* ==================================================
+   HOVER BOTÃO VOLTAR
+================================================== */
+
+.botao-voltar-cadastrar-quantidade:hover:not(:disabled) {
+
+    opacity: 0.7;
+}
+
+
+/* ==================================================
+   ACTIVE BOTÃO VOLTAR
+================================================== */
+
+.botao-voltar-cadastrar-quantidade:active:not(:disabled) {
+
+    transform: scale(0.97);
+}
+
+
+/* ==================================================
+   DESABILITADO
+================================================== */
+
+.botao-voltar-cadastrar-quantidade:disabled {
+
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* ==================================================
+   DESCRIÇÃO
+================================================== */
+
+.cadastrar-quantidade-descricao {
+
+    margin: 0 0 30px;
+
+    text-align: center;
+
+    color: #bdbdbd;
+
+    font-size: 15px;
+}
+
+
+/* ==================================================
+   MENSAGENS
+================================================== */
+
+.cadastro-mensagem {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 14px 16px;
+
+    margin-bottom: 20px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+
+/* ==================================================
+   ERRO
+================================================== */
+
+.cadastro-erro {
+
+    background: #2a2a2a;
+
+    border: 1px solid #b74b4b;
+
+    color: #ffb3b3;
+}
+
+
+/* ==================================================
+   SUCESSO
+================================================== */
+
+.cadastro-sucesso {
+
+    background: #2a2a2a;
+
+    border: 1px solid #4caf50;
+
+    color: #a5d6a7;
+}
+
+
+/* ==================================================
+   FORMULÁRIO
+================================================== */
+
+.form-cadastrar-variacao {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    padding: 30px;
+
+    background: #1e1e1e;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   CAMPO
+================================================== */
+
+.campo-quantidade {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    width: 100%;
+}
+
+
+/* ==================================================
+   LABEL
+================================================== */
+
+.campo-quantidade label {
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    color: #f5f5f5;
+}
+
+
+/* ==================================================
+   SELECT
+================================================== */
+
+.campo-quantidade select {
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    background: #2a2a2a;
+
+    color: #f5f5f5;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* ==================================================
+   SELECT - FOCO
+================================================== */
+
+.campo-quantidade select:focus {
+
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 101, 192, 0.15);
+}
+
+
+/* ==================================================
+   SELECT - HOVER
+================================================== */
+
+.campo-quantidade select:hover {
+
+    border-color: #1565c0;
+}
+
+
+/* ==================================================
+   SELECT - DESABILITADO
+================================================== */
+
+.campo-quantidade select:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* ==================================================
+   OPÇÕES
+================================================== */
+
+.campo-quantidade select option {
+
+    background: #2a2a2a;
+
+    color: #f5f5f5;
+}
+
+
+/* ==================================================
+   COR SELECIONADA
+================================================== */
+
+.cor-selecionada {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 12px;
+
+    background: #2a2a2a;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TEXTO DA COR
+================================================== */
+
+.cor-selecionada span {
+
+    color: #f5f5f5;
+}
+
+
+/* ==================================================
+   NOME DA COR
+================================================== */
+
+.cor-selecionada strong {
+
+    color: #1565c0;
+
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   CAMPO TAMANHOS
+================================================== */
+
+.campo-tamanhos {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    width: 100%;
+}
+
+
+/* ==================================================
+   LABEL TAMANHOS
+================================================== */
+
+.label-tamanhos {
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    color: #f5f5f5;
+}
+
+
+/* ==================================================
+   LISTA DE TAMANHOS
+================================================== */
+
+.campo-tamanhos .lista-tamanhos {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    width: 100%;
+}
+
+
+/* ==================================================
+   ITEM TAMANHO
+================================================== */
+
+.item-tamanho {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    box-sizing: border-box;
+
+    background: #2a2a2a;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* ==================================================
+   HOVER ITEM
+================================================== */
+
+.item-tamanho:hover {
+
+    border-color: #1565c0;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==================================================
+   TAMANHO SELECIONADO
+================================================== */
+
+.item-tamanho:has(
+    input[type="checkbox"]:checked
+) {
+
+    background: rgba(21, 101, 192, 0.15);
+
+    border-color: #1565c0;
+}
+
+
+/* ==================================================
+   CHECKBOX + TAMANHO
+================================================== */
+
+.checkbox-tamanho {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #f5f5f5;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   CHECKBOX
+================================================== */
+
+.checkbox-tamanho input[type="checkbox"] {
+
+    width: 18px;
+
+    height: 18px;
+
+    margin: 0;
+
+    accent-color: #1565c0;
+
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   INPUT QUANTIDADE
+================================================== */
+
+.input-quantidade-tamanho {
+
+    width: 150px;
+
+    padding: 10px 12px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    background: #1b1b1b;
+
+    color: #f5f5f5;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* ==================================================
+   INPUT - FOCO
+================================================== */
+
+.input-quantidade-tamanho:focus {
+
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 101, 192, 0.20);
+}
+
+
+/* ==================================================
+   INPUT - DESABILITADO
+================================================== */
+
+.input-quantidade-tamanho:disabled {
+
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* ==================================================
+   PLACEHOLDER
+================================================== */
+
+.input-quantidade-tamanho::placeholder {
+
+    color: #bdbdbd;
+
+    opacity: 0.6;
+}
+
+
+/* ==================================================
+   BOTÃO CADASTRAR
+================================================== */
+
+.botao-cadastrar-variacao {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 5px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #f5f5f5;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* ==================================================
+   HOVER BOTÃO
+================================================== */
+
+.botao-cadastrar-variacao:hover:not(:disabled) {
+
+    background: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(21, 101, 192, 0.25);
+}
+
+
+/* ==================================================
+   ACTIVE BOTÃO
+================================================== */
+
+.botao-cadastrar-variacao:active:not(:disabled) {
+
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   DESABILITADO
+================================================== */
+
+.botao-cadastrar-variacao:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 700px) {
+
+    .cadastrar-quantidade {
+
+        width: 92%;
+
+        margin-top: 20px;
+    }
+
+
+    .form-cadastrar-variacao {
+
+        padding: 22px;
+    }
+
+
+    .cabecalho-cadastrar-quantidade h2 {
+
+        font-size: 25px;
+    }
+
+
+    .item-tamanho {
+
+        padding: 12px;
+    }
+
+
+    .input-quantidade-tamanho {
+
+        width: 130px;
+    }
+
+}
+
+
+/* ==================================================
+   CELULAR
+================================================== */
+
+@media (max-width: 500px) {
+
+    .cadastrar-quantidade {
+
+        width: 95%;
+
+        margin-top: 20px;
+    }
+
+
+    .form-cadastrar-variacao {
+
+        padding: 18px;
+
+        gap: 17px;
+    }
+
+
+    .cabecalho-cadastrar-quantidade h2 {
+
+        font-size: 23px;
+    }
+
+
+    .cadastrar-quantidade-descricao {
+
+        font-size: 14px;
+    }
+
+
+    .botao-voltar-cadastrar-quantidade {
+
+        font-size: 14px;
+
+        padding: 8px;
+    }
+
+
+    .campo-quantidade select {
+
+        font-size: 14px;
+
+        padding: 11px 12px;
+    }
+
+
+    .cor-selecionada {
+
+        font-size: 14px;
+
+        padding: 11px;
+    }
+
+
+    /* ==================================================
+       TAMANHOS NO CELULAR
+    ================================================== */
+
+    .item-tamanho {
+
+        align-items: stretch;
+
+        flex-direction: column;
+
+        gap: 10px;
+
+        padding: 12px;
+    }
+
+
+    .checkbox-tamanho {
+
+        width: 100%;
+    }
+
+
+    .input-quantidade-tamanho {
+
+        width: 100%;
+
+        font-size: 14px;
+
+        padding: 11px 12px;
+    }
+
+
+    .botao-cadastrar-variacao {
+
+        font-size: 15px;
+
+        padding: 13px;
+    }
+
+}

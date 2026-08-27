@@ -1,0 +1,505 @@
+/* ==================================================
+   CONTAINER PRINCIPAL
+================================================== */
+
+.pagamento-container {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+
+    background: #1e1e1e;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   CARD PRINCIPAL
+================================================== */
+
+.pagamento-card {
+    width: 100%;
+    max-width: 900px;
+
+    background: #2a2a2a;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    padding: 40px;
+
+    box-shadow:
+        0 0 20px
+        rgba(0, 0, 0, .4);
+
+    text-align: center;
+
+    box-sizing: border-box;
+
+    color: #ffffff;
+}
+
+
+/* ==================================================
+   TÍTULO
+================================================== */
+
+.pagamento-card h1 {
+    margin: 0 0 10px;
+
+    color: #ffffff;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   NÚMERO DA COMPRA
+================================================== */
+
+.numero-compra {
+    color: #bdbdbd;
+
+    margin: 0 0 50px;
+
+    font-size: 15px;
+}
+
+
+/* ==================================================
+   STATUS
+================================================== */
+
+.status-compra {
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: center;
+
+    width: 100%;
+
+    margin-bottom: 50px;
+}
+
+
+/* ==================================================
+   ITEM DO STATUS
+================================================== */
+
+.status-item {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    width: 150px;
+
+    position: relative;
+}
+
+
+/* ==================================================
+   CÍRCULO DO STATUS
+================================================== */
+
+.status-circulo {
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    background: #1b1b1b;
+
+    border: 1px solid #444;
+
+    color: #bdbdbd;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+
+    font-size: 18px;
+
+    z-index: 2;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TEXTO DO STATUS
+================================================== */
+
+.status-item span {
+    margin-top: 12px;
+
+    font-size: 14px;
+
+    color: #bdbdbd;
+
+    line-height: 1.3;
+}
+
+
+/* ==================================================
+   STATUS CONCLUÍDO
+================================================== */
+
+.status-item.ativo .status-circulo {
+    background: #1565c0;
+
+    border-color: #1565c0;
+
+    color: #ffffff;
+}
+
+
+.status-item.ativo span {
+    color: #ffffff;
+
+    font-weight: 600;
+}
+
+
+/* ==================================================
+   STATUS ATUAL
+================================================== */
+
+.status-item.atual .status-circulo {
+    background: #1565c0;
+
+    border-color: #1565c0;
+
+    color: #ffffff;
+
+    box-shadow:
+        0 0 0 5px
+        rgba(21, 101, 192, .20);
+}
+
+
+.status-item.atual span {
+    color: #ffffff;
+
+    font-weight: 600;
+}
+
+
+/* ==================================================
+   LINHA DO STATUS
+================================================== */
+
+.status-linha {
+    height: 3px;
+
+    width: 80px;
+
+    background: #444;
+
+    margin-top: 21px;
+
+    border-radius: 2px;
+}
+
+
+/* ==================================================
+   LINHA ATIVA
+================================================== */
+
+.status-linha.ativo {
+    background: #1565c0;
+}
+
+
+/* ==================================================
+   AVISO
+================================================== */
+
+.aviso-ficticio {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    text-align: left;
+
+    background: #1b1b1b;
+
+    border: 1px solid #444;
+
+    border-radius: 10px;
+
+    padding: 25px;
+
+    margin-bottom: 30px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   ÍCONE DO AVISO
+================================================== */
+
+.aviso-icone {
+    min-width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    background: #1565c0;
+
+    border: 1px solid #1565c0;
+
+    color: #ffffff;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bold;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TÍTULO DO AVISO
+================================================== */
+
+.aviso-ficticio h2 {
+    margin: 0 0 10px;
+
+    color: #ffffff;
+
+    font-size: 18px;
+}
+
+
+/* ==================================================
+   TEXTO DO AVISO
+================================================== */
+
+.aviso-ficticio p {
+    margin: 5px 0;
+
+    color: #bdbdbd;
+
+    line-height: 1.5;
+
+    font-size: 14px;
+}
+
+
+/* ==================================================
+   BOTÃO
+================================================== */
+
+.voltar-inicio {
+    border: 1px solid #1565c0;
+
+    background: #1565c0;
+
+    color: #ffffff;
+
+    padding: 13px 25px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* ==================================================
+   HOVER BOTÃO
+================================================== */
+
+.voltar-inicio:hover {
+    background: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px
+        rgba(21, 101, 192, .25);
+}
+
+
+/* ==================================================
+   ACTIVE
+================================================== */
+
+.voltar-inicio:active {
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE
+================================================== */
+
+@media (max-width: 750px) {
+
+    .pagamento-container {
+        padding: 25px 20px;
+    }
+
+
+    .pagamento-card {
+        padding: 30px;
+    }
+
+
+    .pagamento-card h1 {
+        font-size: 25px;
+    }
+
+
+    .status-item {
+        width: 120px;
+    }
+
+
+    .status-linha {
+        width: 55px;
+    }
+
+}
+
+
+/* ==================================================
+   CELULAR
+================================================== */
+
+@media (max-width: 500px) {
+
+    .pagamento-container {
+        min-height: calc(100vh - 70px);
+
+        padding: 20px 15px;
+    }
+
+
+    .pagamento-card {
+        padding: 22px 18px;
+
+        border-radius: 10px;
+    }
+
+
+    .pagamento-card h1 {
+        font-size: 23px;
+    }
+
+
+    .numero-compra {
+        font-size: 14px;
+
+        margin-bottom: 35px;
+    }
+
+
+    /* ==============================================
+       STATUS NO CELULAR
+    ============================================== */
+
+    .status-compra {
+        margin-bottom: 35px;
+    }
+
+
+    .status-item {
+        width: 85px;
+    }
+
+
+    .status-circulo {
+        width: 40px;
+        height: 40px;
+
+        font-size: 16px;
+    }
+
+
+    .status-item span {
+        font-size: 12px;
+
+        margin-top: 10px;
+    }
+
+
+    .status-linha {
+        width: 30px;
+
+        margin-top: 19px;
+    }
+
+
+    /* ==============================================
+       AVISO
+    ============================================== */
+
+    .aviso-ficticio {
+        padding: 18px;
+
+        gap: 12px;
+    }
+
+
+    .aviso-icone {
+        min-width: 32px;
+
+        height: 32px;
+
+        font-size: 14px;
+    }
+
+
+    .aviso-ficticio h2 {
+        font-size: 17px;
+    }
+
+
+    .aviso-ficticio p {
+        font-size: 13px;
+    }
+
+
+    /* ==============================================
+       BOTÃO
+    ============================================== */
+
+    .voltar-inicio {
+        width: 100%;
+
+        padding: 13px;
+
+        font-size: 15px;
+    }
+
+}

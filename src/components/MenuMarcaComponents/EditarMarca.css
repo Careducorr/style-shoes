@@ -1,0 +1,548 @@
+/* ================================================== */
+/* CONTAINER PRINCIPAL */
+/* ================================================== */
+
+.editar-marca {
+
+    width: 700px;
+
+    margin: 30px auto;
+
+    padding: 40px;
+
+    box-sizing: border-box;
+
+    background: #2a2a2a;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 20px
+        rgba(0, 0, 0, .4);
+
+    text-align: center;
+}
+
+
+/* ================================================== */
+/* TÍTULO */
+/* ================================================== */
+
+.editar-marca h2 {
+
+    color: #ffffff;
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+}
+
+
+/* ================================================== */
+/* DESCRIÇÃO */
+/* ================================================== */
+
+.editar-marca-descricao {
+
+    color: #bdbdbd;
+
+    font-size: 16px;
+
+    margin-bottom: 30px;
+}
+
+
+/* ================================================== */
+/* ÁREA DE SELEÇÃO */
+/* ================================================== */
+
+.editar-marca-selecao {
+
+    position: relative;
+
+    width: 100%;
+
+    margin-bottom: 25px;
+}
+
+
+/* ================================================== */
+/* BOTÃO SELECIONAR MARCA */
+/* ================================================== */
+
+.botao-selecionar-marca {
+
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 15px;
+
+    box-sizing: border-box;
+
+    background: #1b1b1b;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+
+.botao-selecionar-marca:hover {
+
+    border-color: #1565c0;
+}
+
+
+.botao-selecionar-marca:disabled {
+
+    cursor: not-allowed;
+
+    opacity: .7;
+}
+
+
+/* ================================================== */
+/* LISTA DE MARCAS */
+/* ================================================== */
+
+.lista-marcas-editar {
+
+    width: 100%;
+
+    max-height: 250px;
+
+    overflow-y: auto;
+
+    margin-top: 8px;
+
+    background: #1b1b1b;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    box-sizing: border-box;
+}
+
+
+/* ================================================== */
+/* ITEM DA LISTA */
+/* ================================================== */
+
+.marca-item-editar {
+
+    width: 100%;
+
+    min-height: 50px;
+
+    padding: 10px 15px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    background: #1b1b1b;
+
+    border: none;
+
+    border-bottom: 1px solid #444;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: .2s;
+}
+
+
+.marca-item-editar:last-child {
+
+    border-bottom: none;
+}
+
+
+.marca-item-editar:hover {
+
+    background: #1565c0;
+
+    color: #ffffff;
+}
+
+
+/* ================================================== */
+/* ID DA MARCA */
+/* ================================================== */
+
+.marca-item-editar span:last-child {
+
+    color: #bdbdbd;
+
+    font-size: 13px;
+}
+
+
+/* ================================================== */
+/* FORMULÁRIO */
+/* ================================================== */
+
+.form-editar-marca {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: left;
+}
+
+
+/* ================================================== */
+/* LABEL */
+/* ================================================== */
+
+.form-editar-marca label {
+
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+
+/* ================================================== */
+/* INPUT */
+/* ================================================== */
+
+.form-editar-marca input {
+
+    width: 100%;
+
+    height: 50px;
+
+    box-sizing: border-box;
+
+    padding: 0 15px;
+
+    background: #1b1b1b;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: .3s;
+}
+
+
+/* ================================================== */
+/* PLACEHOLDER */
+/* ================================================== */
+
+.form-editar-marca input::placeholder {
+
+    color: #bdbdbd;
+}
+
+
+/* ================================================== */
+/* INPUT FOCADO */
+/* ================================================== */
+
+.form-editar-marca input:focus {
+
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 101, 192, 0.20);
+}
+
+
+/* ================================================== */
+/* MENSAGENS */
+/* ================================================== */
+
+.editar-marca-message {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+
+/* ================================================== */
+/* SUCESSO */
+/* ================================================== */
+
+.editar-marca-message.success {
+
+    background: rgba(21, 101, 192, .18);
+
+    border: 1px solid #1565c0;
+
+    color: #ffffff;
+}
+
+
+/* ================================================== */
+/* ERRO */
+/* ================================================== */
+
+.editar-marca-message.error {
+
+    background: rgba(185, 28, 28, .18);
+
+    border: 1px solid #b91c1c;
+
+    color: #fca5a5;
+}
+
+
+/* ================================================== */
+/* ÍCONE DA MENSAGEM */
+/* ================================================== */
+
+.editar-marca-message strong {
+
+    font-size: 18px;
+}
+
+
+/* ================================================== */
+/* BOTÃO EDITAR */
+/* ================================================== */
+
+.botao-editar-marca {
+
+    width: 100%;
+
+    height: 50px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+
+.botao-editar-marca:hover {
+
+    background: #1976d2;
+
+    border-color: #1976d2;
+}
+
+
+/* ================================================== */
+/* BOTÃO DESABILITADO */
+/* ================================================== */
+
+.botao-editar-marca:disabled {
+
+    background: #555;
+
+    border-color: #555;
+
+    color: #999;
+
+    cursor: not-allowed;
+
+    opacity: .7;
+}
+
+
+/* ================================================== */
+/* BOTÃO VOLTAR */
+/* ================================================== */
+
+.botao-voltar-marca {
+
+    display: block;
+
+    margin: 25px auto 0 auto;
+
+    padding: 12px 30px;
+
+    background: #2a2a2a;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    color: #bdbdbd;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+
+.botao-voltar-marca:hover {
+
+    border-color: #1565c0;
+
+    color: #ffffff;
+
+    background: #1b1b1b;
+}
+
+
+/* ================================================== */
+/* SCROLL DA LISTA */
+/* ================================================== */
+
+.lista-marcas-editar::-webkit-scrollbar {
+
+    width: 8px;
+}
+
+
+.lista-marcas-editar::-webkit-scrollbar-track {
+
+    background: #2a2a2a;
+}
+
+
+.lista-marcas-editar::-webkit-scrollbar-thumb {
+
+    background: #444;
+
+    border-radius: 10px;
+}
+
+
+.lista-marcas-editar::-webkit-scrollbar-thumb:hover {
+
+    background: #1565c0;
+}
+
+
+/* ================================================== */
+/* RESPONSIVIDADE */
+/* ================================================== */
+
+@media (max-width: 750px) {
+
+    .editar-marca {
+
+        width: 90%;
+
+        padding: 30px;
+    }
+
+}
+
+
+/* ================================================== */
+/* CELULAR */
+/* ================================================== */
+
+@media (max-width: 500px) {
+
+    .editar-marca {
+
+        width: 95%;
+
+        padding: 20px;
+
+        margin: 20px auto;
+    }
+
+
+    .editar-marca h2 {
+
+        font-size: 24px;
+    }
+
+
+    .editar-marca-descricao {
+
+        font-size: 14px;
+    }
+
+
+    .marca-item-editar {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 5px;
+    }
+
+
+    .form-editar-marca input {
+
+        height: 48px;
+    }
+
+
+    .botao-editar-marca {
+
+        height: 50px;
+    }
+
+}
+

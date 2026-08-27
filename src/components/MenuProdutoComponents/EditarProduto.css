@@ -1,0 +1,43 @@
+.editar-em-desenvolvimento {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    min-height: 400px;
+
+}
+
+.editar-em-desenvolvimento h2 {
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+.editar-em-desenvolvimento p {
+
+    font-size: 16px;
+
+    margin-bottom: 25px;
+
+}
+
+.editar-em-desenvolvimento img {
+
+    width: 280px;
+
+    max-width: 100%;
+
+    border-radius: 10px;
+
+}

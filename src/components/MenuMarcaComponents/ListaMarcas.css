@@ -1,0 +1,452 @@
+/* ================================================== */
+/* LISTA DE MARCAS */
+/* ================================================== */
+
+.lista-marcas {
+
+    width: 90%;
+
+    max-width: 1000px;
+
+    margin: 40px auto;
+
+    text-align: center;
+
+    color: var(--texto, #ffffff);
+
+    box-sizing: border-box;
+}
+
+
+/* ================================================== */
+/* TÍTULO */
+/* ================================================== */
+
+.lista-marcas h2 {
+
+    margin: 0 0 30px;
+
+    font-size: 26px;
+
+    font-weight: bold;
+
+    color: var(--texto, #ffffff);
+}
+
+
+/* ================================================== */
+/* CONTAINER DA TABELA */
+/* ================================================== */
+
+.tabela-marcas-container {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    border: 1px solid var(--borda, #444);
+
+    border-radius: 10px;
+
+    background-color: var(--bg-card, #2a2a2a);
+
+    box-sizing: border-box;
+}
+
+
+/* ================================================== */
+/* TABELA */
+/* ================================================== */
+
+.tabela-marcas {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: var(--bg-card, #2a2a2a);
+
+    color: var(--texto, #ffffff);
+
+    table-layout: fixed;
+}
+
+
+/* ================================================== */
+/* CABEÇALHO DA TABELA */
+/* ================================================== */
+
+.tabela-marcas thead {
+
+    background-color: var(--bg-escuro, #1b1b1b);
+}
+
+
+/* ================================================== */
+/* TÍTULOS DAS COLUNAS */
+/* ================================================== */
+
+.tabela-marcas th {
+
+    padding: 16px;
+
+    border-bottom: 2px solid var(--azul, #1565c0);
+
+    color: var(--azul, #1565c0);
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    white-space: nowrap;
+}
+
+
+/* ================================================== */
+/* CÉLULAS */
+/* ================================================== */
+
+.tabela-marcas td {
+
+    padding: 15px;
+
+    border-top: 1px solid var(--borda, #444);
+
+    color: var(--texto, #ffffff);
+
+    font-size: 15px;
+
+    text-align: center;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+
+/* ================================================== */
+/* LINHAS */
+/* ================================================== */
+
+.tabela-marcas tbody tr {
+
+    background-color: var(--bg-card, #2a2a2a);
+
+    transition:
+        background-color 0.2s ease;
+}
+
+
+/* ================================================== */
+/* HOVER DA LINHA */
+/* ================================================== */
+
+.tabela-marcas tbody tr:hover {
+
+    background-color: var(--azul, #1565c0);
+
+}
+
+
+/* ================================================== */
+/* HOVER DAS CÉLULAS */
+/* ================================================== */
+
+.tabela-marcas tbody tr:hover td {
+
+    color: #ffffff;
+
+    border-top-color: var(--azul, #1565c0);
+}
+
+
+/* ================================================== */
+/* LINHA ALTERNADA */
+/* ================================================== */
+
+.tabela-marcas tbody tr:nth-child(even) {
+
+    background-color: #252525;
+}
+
+
+.tabela-marcas tbody tr:nth-child(even):hover {
+
+    background-color: var(--azul, #1565c0);
+}
+
+
+/* ================================================== */
+/* ID DA MARCA */
+/* ================================================== */
+
+.tabela-marcas td:last-child {
+
+    font-weight: 600;
+
+    color: #bdbdbd;
+}
+
+
+.tabela-marcas tbody tr:hover td:last-child {
+
+    color: #ffffff;
+}
+
+
+/* ================================================== */
+/* MENSAGENS */
+/* ================================================== */
+
+.lista-marcas > p {
+
+    margin: 25px 0;
+
+    color: #bdbdbd;
+
+    font-size: 15px;
+}
+
+
+/* ================================================== */
+/* ERRO */
+/* ================================================== */
+
+.lista-marcas-erro {
+
+    color: #fca5a5 !important;
+
+    font-weight: 600;
+}
+
+
+/* ================================================== */
+/* BOTÃO VOLTAR */
+/* ================================================== */
+
+/*
+   O BotaoVoltar é renderizado como um componente
+   separado depois da tabela.
+
+   Aqui usamos flex para garantir que ele fique
+   exatamente no centro da tela.
+*/
+
+.lista-marcas > .botao-voltar,
+.lista-marcas > .menu-voltar-painel {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 100%;
+
+    margin: 25px auto 0;
+
+    text-align: center;
+
+}
+
+
+/* ================================================== */
+/* CASO O BOTÃO SEJA UM BUTTON DIRETO */
+/* ================================================== */
+
+.lista-marcas > button.botao-voltar {
+
+    width: auto;
+
+    min-width: 120px;
+
+    margin: 25px auto 0;
+
+    padding: 10px 30px;
+
+    border: 1px solid var(--borda, #444);
+
+    border-radius: 8px;
+
+    background-color: var(--bg-card, #2a2a2a);
+
+    color: var(--texto, #ffffff);
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* ================================================== */
+/* HOVER BOTÃO */
+/* ================================================== */
+
+.lista-marcas > button.botao-voltar:hover {
+
+    background-color: var(--azul, #1565c0);
+
+    border-color: var(--azul, #1565c0);
+
+    color: #ffffff;
+
+    transform: translateY(-2px);
+}
+
+
+/* ================================================== */
+/* TABELA VAZIA */
+/* ================================================== */
+
+.lista-marcas:has(.tabela-marcas-container) {
+
+    padding-bottom: 10px;
+}
+
+
+/* ================================================== */
+/* TABLET */
+/* ================================================== */
+
+@media (max-width: 700px) {
+
+    .lista-marcas {
+
+        width: 92%;
+
+        margin: 30px auto;
+    }
+
+
+    .lista-marcas h2 {
+
+        font-size: 24px;
+
+        margin-bottom: 25px;
+    }
+
+
+    .tabela-marcas th,
+    .tabela-marcas td {
+
+        padding: 13px 10px;
+
+        font-size: 14px;
+    }
+
+}
+
+
+/* ================================================== */
+/* CELULAR */
+/* ================================================== */
+
+@media (max-width: 500px) {
+
+    .lista-marcas {
+
+        width: 95%;
+
+        margin: 25px auto;
+    }
+
+
+    .lista-marcas h2 {
+
+        font-size: 22px;
+
+        margin-bottom: 20px;
+    }
+
+
+    /*
+       Permite rolagem horizontal da tabela
+       sem quebrar o layout.
+    */
+
+    .tabela-marcas-container {
+
+        overflow-x: auto;
+    }
+
+
+    .tabela-marcas {
+
+        min-width: 600px;
+
+        table-layout: auto;
+    }
+
+
+    .tabela-marcas th,
+    .tabela-marcas td {
+
+        padding: 12px 10px;
+
+        font-size: 13px;
+    }
+
+
+    /* Botão sempre centralizado */
+
+    .lista-marcas > .botao-voltar,
+    .lista-marcas > .menu-voltar-painel {
+
+        justify-content: center;
+
+        margin-top: 25px;
+    }
+
+
+    .lista-marcas > button.botao-voltar {
+
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+}
+
+/* ================================================== */
+/* CONTAINER DO BOTÃO VOLTAR */
+/* ================================================== */
+
+.container-botao-voltar {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin-top: 30px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ================================================== */
+/* GARANTE QUE O COMPONENTE FIQUE CENTRALIZADO */
+/* ================================================== */
+
+.container-botao-voltar > * {
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}

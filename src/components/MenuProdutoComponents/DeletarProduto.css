@@ -1,0 +1,610 @@
+/* ==================================================
+   CONTAINER
+================================================== */
+
+.deletar-produto {
+
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: 30px auto 50px;
+
+    color: white;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ==================================================
+   CARREGANDO
+================================================== */
+
+.deletar-loading {
+
+    text-align: center;
+
+    color: #bdbdbd;
+
+    font-size: 15px;
+
+    padding: 30px 0;
+
+}
+
+
+/* ==================================================
+   CABEÇALHO
+================================================== */
+
+.cabecalho-deletar-produto {
+
+    margin: 0 0 30px;
+
+    text-align: center;
+
+}
+
+
+.cabecalho-deletar-produto h2 {
+
+    margin: 0 0 10px;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: white;
+
+}
+
+
+.cabecalho-deletar-produto p {
+
+    margin: 0;
+
+    color: #bdbdbd;
+
+    font-size: 15px;
+
+}
+
+
+/* ==================================================
+   MENSAGENS
+================================================== */
+
+.deletar-mensagem {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 14px 16px;
+
+    margin-bottom: 20px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+}
+
+
+/* ==================================================
+   ERRO
+================================================== */
+
+.deletar-erro {
+
+    background: #3a1f1f;
+
+    border: 1px solid #b74b4b;
+
+    color: #ffb3b3;
+
+}
+
+
+/* ==================================================
+   SUCESSO
+================================================== */
+
+.deletar-sucesso {
+
+    background: #1f3a25;
+
+    border: 1px solid #4caf50;
+
+    color: #a5d6a7;
+
+}
+
+
+/* ==================================================
+   SELEÇÃO DO PRODUTO
+================================================== */
+
+.campo-deletar-produto {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    padding: 30px;
+
+    margin-bottom: 20px;
+
+    background: #1e1e1e;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ==================================================
+   LABEL
+================================================== */
+
+.campo-deletar-produto label {
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    color: white;
+
+}
+
+
+/* ==================================================
+   SELECT
+================================================== */
+
+.campo-deletar-produto select {
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #555;
+
+    border-radius: 8px;
+
+    background: #2a2a2a;
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+/* ==================================================
+   SELECT - FOCO
+================================================== */
+
+.campo-deletar-produto select:focus {
+
+    border-color: #ff9800;
+
+    box-shadow:
+        0 0 0 2px rgba(255, 152, 0, 0.15);
+
+}
+
+
+/* ==================================================
+   SELECT - HOVER
+================================================== */
+
+.campo-deletar-produto select:hover {
+
+    border-color: #777;
+
+}
+
+
+/* ==================================================
+   SELECT - DESABILITADO
+================================================== */
+
+.campo-deletar-produto select:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ==================================================
+   OPÇÕES DO SELECT
+================================================== */
+
+.campo-deletar-produto select option {
+
+    background: #2a2a2a;
+
+    color: white;
+
+}
+
+
+/* ==================================================
+   CARD DO PRODUTO SELECIONADO
+================================================== */
+
+.produto-deletar-card {
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    background: #1e1e1e;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ==================================================
+   FOTO DO PRODUTO
+================================================== */
+
+.produto-deletar-foto {
+
+    width: 120px;
+
+    height: 120px;
+
+    flex-shrink: 0;
+
+    border-radius: 8px;
+
+    overflow: hidden;
+
+    background: #2a2a2a;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+.produto-deletar-foto img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+/* ==================================================
+   SEM FOTO
+================================================== */
+
+.produto-sem-foto {
+
+    color: #888;
+
+    font-size: 40px;
+
+}
+
+
+/* ==================================================
+   INFORMAÇÕES DO PRODUTO
+================================================== */
+
+.produto-deletar-info {
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 6px;
+
+}
+
+
+.produto-deletar-info h3 {
+
+    margin: 0 0 4px;
+
+    font-size: 18px;
+
+    color: white;
+
+}
+
+
+.produto-deletar-info p {
+
+    margin: 0;
+
+    font-size: 14px;
+
+    color: #bdbdbd;
+
+}
+
+
+.produto-deletar-info strong {
+
+    color: white;
+
+}
+
+
+/* ==================================================
+   AVISO DE EXCLUSÃO
+================================================== */
+
+.aviso-exclusao {
+
+    padding: 18px 20px;
+
+    margin-bottom: 20px;
+
+    background: #3a1f1f;
+
+    border: 1px solid #b74b4b;
+
+    border-radius: 12px;
+
+    box-sizing: border-box;
+
+    color: #ffb3b3;
+
+    font-size: 14px;
+
+}
+
+
+.aviso-exclusao strong {
+
+    color: #ffb3b3;
+
+}
+
+
+.aviso-exclusao p {
+
+    margin: 8px 0;
+
+    line-height: 1.5;
+
+}
+
+
+.aviso-exclusao ul {
+
+    margin: 8px 0;
+
+    padding-left: 20px;
+
+}
+
+
+.aviso-exclusao li {
+
+    margin: 4px 0;
+
+}
+
+
+/* ==================================================
+   BOTÃO DELETAR
+================================================== */
+
+.botao-deletar-produto {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 5px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #e53935;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+
+/* ==================================================
+   BOTÃO - HOVER
+================================================== */
+
+.botao-deletar-produto:hover:not(:disabled) {
+
+    background: #ef5350;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(229, 57, 53, 0.25);
+
+}
+
+
+/* ==================================================
+   BOTÃO - ACTIVE
+================================================== */
+
+.botao-deletar-produto:active:not(:disabled) {
+
+    transform: translateY(0);
+
+}
+
+
+/* ==================================================
+   BOTÃO - DESABILITADO
+================================================== */
+
+.botao-deletar-produto:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+
+}
+
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 700px) {
+
+    .deletar-produto {
+
+        width: 92%;
+
+        margin-top: 20px;
+
+    }
+
+
+    .campo-deletar-produto,
+    .produto-deletar-card,
+    .aviso-exclusao {
+
+        padding: 18px;
+
+    }
+
+
+    .cabecalho-deletar-produto h2 {
+
+        font-size: 25px;
+
+    }
+
+}
+
+
+/* ==================================================
+   CELULAR
+================================================== */
+
+@media (max-width: 500px) {
+
+    .deletar-produto {
+
+        width: 95%;
+
+    }
+
+
+    .cabecalho-deletar-produto h2 {
+
+        font-size: 23px;
+
+    }
+
+
+    .cabecalho-deletar-produto p,
+    .deletar-loading {
+
+        font-size: 14px;
+
+    }
+
+
+    .campo-deletar-produto select {
+
+        font-size: 14px;
+
+        padding: 11px 12px;
+
+    }
+
+
+    .produto-deletar-card {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+
+    }
+
+
+    .produto-deletar-foto {
+
+        width: 140px;
+
+        height: 140px;
+
+    }
+
+
+    .botao-deletar-produto {
+
+        font-size: 15px;
+
+        padding: 13px;
+
+    }
+
+}

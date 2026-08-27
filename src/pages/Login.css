@@ -1,0 +1,434 @@
+/* ==================================================
+   CONTAINER PRINCIPAL
+================================================== */
+
+.login-container {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: #1e1e1e;
+
+    padding: 30px 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   CARD
+================================================== */
+
+.login-card {
+    width: 420px;
+    max-width: 100%;
+
+    background: #2a2a2a;
+
+    padding: 40px;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 20px
+        rgba(0, 0, 0, .4);
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TÍTULO
+================================================== */
+
+.login-card h1 {
+    color: #ffffff;
+
+    text-align: center;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    margin: 0 0 10px;
+}
+
+
+/* ==================================================
+   DESCRIÇÃO
+================================================== */
+
+.login-card p {
+    color: #bdbdbd;
+
+    text-align: center;
+
+    font-size: 15px;
+
+    margin: 0 0 30px;
+}
+
+
+/* ==================================================
+   FORMULÁRIO
+================================================== */
+
+.login-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+
+/* ==================================================
+   INPUTS
+================================================== */
+
+.login-form input {
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 15px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    background: #1b1b1b;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* ==================================================
+   INPUT - HOVER
+================================================== */
+
+.login-form input:hover {
+    border-color: #1565c0;
+}
+
+
+/* ==================================================
+   INPUT - FOCO
+================================================== */
+
+.login-form input:focus {
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(21, 101, 192, .20);
+}
+
+
+/* ==================================================
+   PLACEHOLDER
+================================================== */
+
+.login-form input::placeholder {
+    color: #bdbdbd;
+
+    opacity: .6;
+}
+
+
+/* ==================================================
+   BOTÃO ENTRAR
+================================================== */
+
+.login-form > button {
+    width: 100%;
+
+    height: 50px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* ==================================================
+   BOTÃO ENTRAR - HOVER
+================================================== */
+
+.login-form > button:hover:not(:disabled) {
+    background: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px
+        rgba(21, 101, 192, .25);
+}
+
+
+/* ==================================================
+   BOTÃO ENTRAR - ACTIVE
+================================================== */
+
+.login-form > button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   BOTÃO DESABILITADO
+================================================== */
+
+.login-form > button:disabled {
+    background: #444;
+
+    border-color: #444;
+
+    color: #999;
+
+    cursor: not-allowed;
+
+    opacity: .7;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* ==================================================
+   TEXTO / LINK
+================================================== */
+
+.login-card span {
+    display: block;
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #bdbdbd;
+
+    font-size: 14px;
+}
+
+
+/* ==================================================
+   LINK
+================================================== */
+
+.login-card a {
+    color: #1565c0;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: color 0.2s ease;
+}
+
+
+/* ==================================================
+   LINK - HOVER
+================================================== */
+
+.login-card a:hover {
+    color: #1976d2;
+
+    text-decoration: underline;
+}
+
+
+/* ==================================================
+   CAMPO DE SENHA
+================================================== */
+
+.password-container {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    width: 100%;
+}
+
+
+/* ==================================================
+   INPUT DE SENHA
+================================================== */
+
+.password-container input {
+    width: 100%;
+
+    padding-right: 50px;
+}
+
+
+/* ==================================================
+   BOTÃO MOSTRAR SENHA
+================================================== */
+
+.show-password {
+    width: auto;
+
+    height: auto;
+
+    position: absolute;
+
+    right: 12px;
+
+    background: transparent !important;
+
+    border: none !important;
+
+    color: #bdbdbd;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 5px;
+
+    font-size: 16px;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+/* ==================================================
+   MOSTRAR SENHA - HOVER
+================================================== */
+
+.show-password:hover {
+    background: transparent !important;
+
+    color: #1565c0;
+
+    transform: scale(1.05);
+}
+
+
+/* ==================================================
+   MOSTRAR SENHA - ACTIVE
+================================================== */
+
+.show-password:active {
+    transform: scale(.95);
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE
+================================================== */
+
+@media (max-width: 500px) {
+
+    .login-container {
+        min-height: calc(100vh - 70px);
+
+        padding: 20px 15px;
+    }
+
+
+    .login-card {
+        width: 100%;
+
+        padding: 30px 22px;
+
+        border-radius: 10px;
+    }
+
+
+    .login-card h1 {
+        font-size: 24px;
+    }
+
+
+    .login-card p {
+        font-size: 14px;
+
+        margin-bottom: 25px;
+    }
+
+
+    .login-form {
+        gap: 15px;
+    }
+
+
+    .login-form input {
+        height: 48px;
+
+        font-size: 15px;
+    }
+
+
+    .login-form > button {
+        height: 48px;
+
+        font-size: 16px;
+    }
+
+}
+
+/* ==================================================
+   AUTOFILL - MANTER FUNDO ESCURO
+================================================== */
+
+.login-form input:-webkit-autofill,
+.login-form input:-webkit-autofill:hover,
+.login-form input:-webkit-autofill:focus,
+.login-form input:-webkit-autofill:active {
+
+    -webkit-box-shadow: 0 0 0 1000px #1b1b1b inset !important;
+
+    box-shadow: 0 0 0 1000px #1b1b1b inset !important;
+
+    -webkit-text-fill-color: #ffffff !important;
+
+    color: #ffffff !important;
+
+    caret-color: #ffffff;
+
+    transition: background-color 9999s ease-in-out 0s;
+
+}

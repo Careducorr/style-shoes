@@ -1,0 +1,202 @@
+.footer {
+
+    background: #1b1b1b;
+
+    color: #bdbdbd;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #444;
+
+}
+
+
+/* ==================================================
+   CONTAINER
+================================================== */
+
+.footer-container {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 40px;
+
+    padding: 0 30px 20px;
+
+}
+
+
+/* ==================================================
+   SEÇÕES
+================================================== */
+
+.footer-section h3 {
+
+    color: #ffffff;
+
+    font-size: 24px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.footer-section h4 {
+
+    color: #ffffff;
+
+    margin-bottom: 18px;
+
+}
+
+
+.footer-section p {
+
+    color: #bdbdbd;
+
+    line-height: 1.6;
+
+    font-size: 14px;
+
+}
+
+
+/* ==================================================
+   LINKS
+================================================== */
+
+.footer-section a {
+
+    display: block;
+
+    color: #bdbdbd;
+
+    text-decoration: none;
+
+    margin-bottom: 12px;
+
+    transition: .3s;
+
+}
+
+
+.footer-section a:hover {
+
+    color: #1565c0;
+
+}
+
+
+/* ==================================================
+   REDES SOCIAIS
+================================================== */
+
+.social a {
+
+    margin-bottom: 12px;
+
+}
+
+
+/* ==================================================
+   PARTE INFERIOR
+================================================== */
+
+.footer-bottom {
+
+    background: #0b0b0b;
+
+    text-align: center;
+
+    padding: 15px;
+
+    border-top: 1px solid #222;
+
+}
+
+
+.footer-bottom p {
+
+    color: #bdbdbd;
+
+    margin: 0;
+
+    font-size: 14px;
+
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE - CELULAR
+================================================== */
+
+@media (max-width: 550px) {
+
+    .footer-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        padding: 0 25px 30px;
+
+    }
+
+
+    .footer-section {
+
+        width: 100%;
+
+    }
+
+
+    .footer-section h3 {
+
+        font-size: 22px;
+
+    }
+
+
+    .footer-section h4 {
+
+        font-size: 17px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    .footer-section p {
+
+        font-size: 14px;
+
+    }
+
+
+    .footer-section a {
+
+        margin-bottom: 10px;
+
+    }
+
+
+    .footer-bottom {
+
+        padding: 18px 15px;
+
+    }
+
+
+    .footer-bottom p {
+
+        font-size: 13px;
+
+    }
+
+}

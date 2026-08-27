@@ -1,0 +1,370 @@
+/* ================================================== */
+
+/* CABEÇALHO DO MENU */
+
+/* ================================================== */
+
+.cabecalho-menu-relatorios {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 100px;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+/* ================================================== */
+
+/* TÍTULO */
+
+/* ================================================== */
+
+.titulo-menu-relatorios {
+
+    position: absolute;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    margin: 0;
+
+    font-size: 32px;
+
+    line-height: 1.2;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    color: white;
+
+    white-space: nowrap;
+
+}
+
+
+/* ================================================== */
+
+/* MENU DE RELATÓRIOS */
+
+/* ================================================== */
+
+.relatorios-menu {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+
+/* ================================================== */
+
+/* OPÇÕES */
+
+/* ================================================== */
+
+.relatorio-opcao {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 200px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #555;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    color: white;
+
+    background: #2a2a2a;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    transition:
+
+        transform .2s ease,
+
+        box-shadow .2s ease,
+
+        border-color .2s ease,
+
+        background .2s ease;
+
+}
+
+
+/* ================================================== */
+
+/* HOVER */
+
+/* ================================================== */
+
+.relatorio-opcao:hover {
+
+    transform: translateY(-5px);
+
+    background: #303030;
+
+    border-color: #ff9800;
+
+    box-shadow:
+
+        0 8px 20px rgba(0, 0, 0, .25);
+
+}
+
+
+/* ================================================== */
+
+/* OPÇÃO ATIVA */
+
+/* ================================================== */
+
+.relatorio-opcao-ativa {
+
+    border: 2px solid #ff9800;
+
+    transform: translateY(-5px);
+
+}
+
+
+/* ================================================== */
+
+/* ÍCONE */
+
+/* ================================================== */
+
+.relatorio-icone {
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ================================================== */
+
+/* TÍTULO DA OPÇÃO */
+
+/* ================================================== */
+
+.relatorio-titulo {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+    color: white;
+
+}
+
+
+/* ================================================== */
+
+/* DESCRIÇÃO */
+
+/* ================================================== */
+
+.relatorio-descricao {
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    color: #bdbdbd;
+
+}
+
+
+/* ================================================== */
+
+/* CONTEÚDO */
+
+/* ================================================== */
+
+.relatorios-conteudo {
+
+    width: 100%;
+
+}
+
+
+/* ================================================== */
+
+/* TABLET */
+
+/* ================================================== */
+
+@media (max-width: 1000px) {
+
+    .relatorios-menu {
+
+        width: 92%;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+
+    }
+
+}
+
+
+/* ================================================== */
+
+/* CELULAR */
+
+/* ================================================== */
+
+@media (max-width: 600px) {
+
+    .cabecalho-menu-relatorios {
+
+        min-height: auto;
+
+        padding: 20px 0;
+
+    }
+
+
+    .titulo-menu-relatorios {
+
+        position: static;
+
+        transform: none;
+
+        width: 100%;
+
+        font-size: 26px;
+
+        line-height: 1.2;
+
+        white-space: normal;
+
+        text-align: center;
+
+    }
+
+
+    .relatorios-menu {
+
+        width: 95%;
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+    }
+
+
+    .relatorio-opcao {
+
+        min-height: 170px;
+
+        padding: 20px;
+
+    }
+
+
+    .relatorio-icone {
+
+        font-size: 35px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    .relatorio-titulo {
+
+        font-size: 19px;
+
+    }
+
+
+    .relatorio-descricao {
+
+        font-size: 14px;
+
+    }
+
+}
+
+.em-desenvolvimento {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    min-height: 400px;
+
+}
+
+.em-desenvolvimento h2 {
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+.em-desenvolvimento p {
+
+    font-size: 16px;
+
+    margin-bottom: 25px;
+
+}
+
+.em-desenvolvimento img {
+
+    width: 280px;
+
+    max-width: 100%;
+
+    border-radius: 10px;
+
+}

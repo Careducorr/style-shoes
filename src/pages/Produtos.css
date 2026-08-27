@@ -1,0 +1,466 @@
+/* ========================================
+   PÁGINA
+======================================== */
+
+.produtos-page {
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+
+/* ========================================
+   BANNER
+======================================== */
+
+.Banner {
+  position: relative;
+
+  width: 100%;
+  height: 20px;
+
+  margin-top: 40px;
+
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+
+  font-size: 20px;
+  font-weight: 700;
+
+  text-align: center;
+
+  border-radius: 0;
+}
+
+
+/* ========================================
+   BOTÃO DA LUPA
+======================================== */
+
+.botao-pesquisa {
+  position: absolute;
+
+  right: 25px;
+  top: 50%;
+
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transform: translateY(-50%);
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+
+  background: rgba(30, 30, 30, 0.85);
+
+  color: white;
+
+  cursor: pointer;
+
+  backdrop-filter: blur(8px);
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.botao-pesquisa:hover {
+  background: #1565c0;
+
+  transform: translateY(-50%) scale(1.05);
+}
+
+
+/* ========================================
+   FUNDO ESCURO
+======================================== */
+
+.overlay-pesquisa {
+  position: fixed;
+
+  top: 70px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  background: rgba(0, 0, 0, 0.55);
+
+  z-index: 998;
+
+  animation: aparecerOverlay 0.25s ease;
+}
+
+
+@keyframes aparecerOverlay {
+
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+/* ========================================
+   MENU LATERAL
+======================================== */
+
+.menu-pesquisa {
+  position: fixed;
+
+  top: 70px;
+  right: 0;
+
+  width: 380px;
+  max-width: 90vw;
+
+  height: calc(100vh - 70px);
+
+  box-sizing: border-box;
+
+  padding: 30px;
+
+  background: #1e1e1e;
+
+  border-left: 1px solid #444;
+
+  z-index: 999;
+
+  transform: translateX(100%);
+
+  transition: transform 0.3s ease;
+
+  box-shadow:
+    -10px 0 30px rgba(0, 0, 0, 0.4);
+
+  overflow-y: auto;
+}
+
+
+/* ========================================
+   MENU ABERTO
+======================================== */
+
+.menu-pesquisa.aberto {
+  transform: translateX(0);
+}
+
+
+/* ========================================
+   CABEÇALHO DO MENU
+======================================== */
+
+.menu-pesquisa-header {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 30px;
+}
+
+
+.menu-pesquisa-header h2 {
+  margin: 0;
+
+  color: white;
+
+  font-size: 24px;
+}
+
+
+.menu-pesquisa-header button {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: transparent;
+
+  color: #aaa;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+
+.menu-pesquisa-header button:hover {
+  background: #2a2a2a;
+
+  color: white;
+}
+
+
+/* ========================================
+   CAMPO DE PESQUISA
+======================================== */
+
+.campo-pesquisa {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 13px 15px;
+
+  background: #2a2a2a;
+
+  border: 1px solid #444;
+
+  border-radius: 8px;
+
+  color: #aaa;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.campo-pesquisa:focus-within {
+  border-color: #1565c0;
+
+  box-shadow:
+    0 0 0 2px rgba(21, 101, 192, 0.15);
+}
+
+
+.campo-pesquisa input {
+  width: 100%;
+
+  min-width: 0;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+
+.campo-pesquisa input::placeholder {
+  color: #888;
+}
+
+
+/* ========================================
+   BOTÃO PESQUISAR
+======================================== */
+
+.botao-pesquisar {
+  width: 100%;
+
+  margin-top: 15px;
+
+  padding: 13px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #1565c0;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+
+.botao-pesquisar:hover {
+  background: #1976d2;
+
+  transform: translateY(-1px);
+}
+
+
+.botao-pesquisar:active {
+  transform: translateY(0);
+}
+
+
+/* ========================================
+   RESPONSIVIDADE
+======================================== */
+
+@media (max-width: 700px) {
+
+  .Banner {
+    min-height: 130px;
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    font-size: 26px;
+  }
+
+
+  .botao-pesquisa {
+    right: 15px;
+    bottom: 15px;
+
+    width: 42px;
+    height: 42px;
+  }
+
+
+  .menu-pesquisa {
+    width: 350px;
+
+    max-width: 90vw;
+
+    padding: 25px;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .Banner {
+    min-height: 120px;
+
+    font-size: 22px;
+  }
+
+
+  .menu-pesquisa {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 20px;
+  }
+
+}
+
+/* ================================================== */
+/* RESPONSIVIDADE - CELULAR PEQUENO */
+/* ================================================== */
+
+@media (max-width: 500px) {
+
+    /* ============================================== */
+    /* BANNER */
+    /* ============================================== */
+
+    .Banner {
+
+        height: auto;
+
+        min-height: 100px;
+
+        margin-top: 25px;
+
+        padding: 20px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+    }
+
+
+    /* ============================================== */
+    /* BOTÃO DA PESQUISA */
+    /* ============================================== */
+
+    .botao-pesquisa {
+
+        position: static;
+
+        transform: none;
+
+        width: 42px;
+
+        height: 42px;
+
+        margin-top: 15px;
+
+        flex-shrink: 0;
+
+    }
+
+
+    .botao-pesquisa:hover {
+
+        transform: scale(1.05);
+
+    }
+
+
+    /* ============================================== */
+    /* MENU LATERAL */
+    /* ============================================== */
+
+    .menu-pesquisa {
+
+        top: 130px;
+
+        margin-top: 5px;
+
+        width: 100%;
+
+        max-width: 100%;
+
+        height: calc(100vh - 130px);
+
+        padding: 20px;
+
+    }
+
+
+    /* ============================================== */
+    /* OVERLAY */
+    /* ============================================== */
+
+    .overlay-pesquisa {
+
+        top: 130px;
+
+    }
+
+}

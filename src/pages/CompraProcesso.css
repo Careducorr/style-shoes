@@ -1,0 +1,601 @@
+/* ==================================================
+   CONTAINER PRINCIPAL
+================================================== */
+
+.compra-processo-container {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    background: #1e1e1e;
+
+    padding: 40px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   CARD PRINCIPAL
+================================================== */
+
+.compra-processo-card {
+    width: 700px;
+    max-width: 100%;
+
+    background: #2a2a2a;
+
+    padding: 40px;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 20px
+        rgba(0, 0, 0, .4);
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TÍTULO
+================================================== */
+
+.compra-processo-card h1 {
+    color: #ffffff;
+
+    font-size: 28px;
+    font-weight: 700;
+
+    text-align: center;
+
+    margin: 0 0 10px;
+}
+
+
+/* ==================================================
+   SUBTÍTULO
+================================================== */
+
+.compra-subtitulo {
+    color: #bdbdbd;
+
+    text-align: center;
+
+    font-size: 16px;
+
+    margin: 0 0 30px;
+}
+
+
+/* ==================================================
+   RESUMO
+================================================== */
+
+.compra-resumo {
+    background: #1b1b1b;
+
+    padding: 25px;
+
+    border: 1px solid #444;
+
+    border-radius: 10px;
+
+    margin-bottom: 25px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TÍTULO DO RESUMO
+================================================== */
+
+.compra-resumo h2 {
+    color: #ffffff;
+
+    font-size: 21px;
+    font-weight: 700;
+
+    margin: 0 0 20px;
+}
+
+
+/* ==================================================
+   ITEM DA COMPRA
+================================================== */
+
+.compra-item {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background: #2a2a2a;
+
+    padding: 15px;
+
+    margin-bottom: 12px;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   ÚLTIMO ITEM
+================================================== */
+
+.compra-item:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==================================================
+   IMAGEM
+================================================== */
+
+.compra-item img {
+    width: 90px;
+    height: 90px;
+
+    object-fit: contain;
+
+    background: #ffffff;
+
+    padding: 8px;
+
+    border-radius: 8px;
+
+    flex-shrink: 0;
+}
+
+
+/* ==================================================
+   INFORMAÇÕES DO PRODUTO
+================================================== */
+
+.compra-item div {
+    flex: 1;
+}
+
+
+/* ==================================================
+   NOME DO PRODUTO
+================================================== */
+
+.compra-item h3 {
+    color: #ffffff;
+
+    font-size: 17px;
+    font-weight: 600;
+
+    margin: 0 0 8px;
+}
+
+
+/* ==================================================
+   INFORMAÇÕES
+================================================== */
+
+.compra-item p {
+    color: #bdbdbd;
+
+    font-size: 14px;
+
+    margin: 3px 0;
+}
+
+
+/* ==================================================
+   SUBTOTAL DO ITEM
+================================================== */
+
+.compra-item strong {
+    color: #1565c0;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+/* ==================================================
+   TOTAL
+================================================== */
+
+.compra-total {
+    color: #ffffff;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    text-align: right;
+
+    margin-top: 20px;
+    padding-top: 20px;
+
+    border-top: 1px solid #444;
+}
+
+
+/* ==================================================
+   ENDEREÇO
+================================================== */
+
+.compra-endereco {
+    background: #1b1b1b;
+
+    padding: 25px;
+
+    border: 1px solid #444;
+
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TÍTULO DO ENDEREÇO
+================================================== */
+
+.compra-endereco h2 {
+    color: #ffffff;
+
+    font-size: 21px;
+    font-weight: 700;
+
+    margin: 0 0 20px;
+}
+
+
+/* ==================================================
+   INPUTS
+================================================== */
+
+.compra-endereco input {
+    width: 100%;
+    height: 45px;
+
+    box-sizing: border-box;
+
+    background: #2a2a2a;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    padding: 0 12px;
+
+    margin-bottom: 12px;
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+/* ==================================================
+   PLACEHOLDER
+================================================== */
+
+.compra-endereco input::placeholder {
+    color: #bdbdbd;
+
+    opacity: .6;
+}
+
+
+/* ==================================================
+   INPUT - HOVER
+================================================== */
+
+.compra-endereco input:hover {
+    border-color: #1565c0;
+}
+
+
+/* ==================================================
+   INPUT - FOCO
+================================================== */
+
+.compra-endereco input:focus {
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(21, 101, 192, .20);
+}
+
+
+/* ==================================================
+   LINHA DE INPUTS
+================================================== */
+
+.endereco-linha {
+    display: flex;
+
+    gap: 12px;
+}
+
+
+/* ==================================================
+   INPUTS DENTRO DA LINHA
+================================================== */
+
+.endereco-linha input {
+    flex: 1;
+}
+
+
+/* ==================================================
+   MENSAGEM
+================================================== */
+
+.compra-message {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+}
+
+
+/* ==================================================
+   MENSAGEM DE SUCESSO
+================================================== */
+
+.compra-message.success {
+    background: rgba(76, 175, 80, .12);
+
+    border: 1px solid #4caf50;
+
+    color: #a5d6a7;
+}
+
+
+/* ==================================================
+   MENSAGEM DE ERRO
+================================================== */
+
+.compra-message.error {
+    background: rgba(183, 75, 75, .12);
+
+    border: 1px solid #b74b4b;
+
+    color: #ffb3b3;
+}
+
+
+/* ==================================================
+   ÍCONE DA MENSAGEM
+================================================== */
+
+.compra-message strong {
+    font-size: 18px;
+}
+
+
+/* ==================================================
+   BOTÃO CONFIRMAR
+================================================== */
+
+.confirmar-compra {
+    width: 100%;
+
+    height: 50px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* ==================================================
+   HOVER
+================================================== */
+
+.confirmar-compra:hover:not(:disabled) {
+    background: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px
+        rgba(21, 101, 192, .25);
+}
+
+
+/* ==================================================
+   ACTIVE
+================================================== */
+
+.confirmar-compra:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   BOTÃO DESABILITADO
+================================================== */
+
+.confirmar-compra:disabled {
+    background: #444;
+
+    border-color: #444;
+
+    color: #999;
+
+    cursor: not-allowed;
+
+    opacity: .7;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE
+================================================== */
+
+@media (max-width: 750px) {
+
+    .compra-processo-container {
+        padding: 20px;
+    }
+
+
+    .compra-processo-card {
+        width: 100%;
+
+        padding: 25px;
+    }
+
+
+    .compra-item {
+        gap: 12px;
+    }
+
+
+    .compra-item img {
+        width: 70px;
+        height: 70px;
+    }
+
+
+    .compra-item strong {
+        font-size: 15px;
+    }
+
+}
+
+
+/* ==================================================
+   CELULAR
+================================================== */
+
+@media (max-width: 500px) {
+
+    .compra-processo-container {
+        padding: 15px;
+    }
+
+
+    .compra-processo-card {
+        padding: 20px;
+
+        border-radius: 10px;
+    }
+
+
+    .compra-processo-card h1 {
+        font-size: 24px;
+    }
+
+
+    .compra-subtitulo {
+        font-size: 14px;
+    }
+
+
+    .compra-resumo,
+    .compra-endereco {
+        padding: 18px;
+    }
+
+
+    .compra-resumo h2,
+    .compra-endereco h2 {
+        font-size: 19px;
+    }
+
+
+    .compra-item {
+        flex-wrap: wrap;
+
+        padding: 12px;
+    }
+
+
+    .compra-item div {
+        min-width: 150px;
+    }
+
+
+    .compra-item strong {
+        width: 100%;
+
+        text-align: right;
+
+        margin-top: 5px;
+    }
+
+
+    .endereco-linha {
+        flex-direction: column;
+
+        gap: 0;
+    }
+
+
+    .compra-endereco input {
+        font-size: 14px;
+    }
+
+
+    .confirmar-compra {
+        font-size: 15px;
+    }
+
+}

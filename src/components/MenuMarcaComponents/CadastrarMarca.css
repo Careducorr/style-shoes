@@ -1,0 +1,397 @@
+/* ================================================== */
+/* CONTAINER PRINCIPAL */
+/* ================================================== */
+
+.cadastrar-marca-container {
+
+    width: 700px;
+
+    margin: 30px auto;
+
+    padding: 40px;
+
+    box-sizing: border-box;
+
+    background: #2a2a2a;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 20px
+        rgba(0, 0, 0, .4);
+
+    text-align: center;
+}
+
+
+/* ================================================== */
+/* TÍTULO */
+/* ================================================== */
+
+.cadastrar-marca-card h1 {
+
+    color: #ffffff;
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+}
+
+
+/* ================================================== */
+/* DESCRIÇÃO */
+/* ================================================== */
+
+.cadastrar-marca-descricao {
+
+    color: #bdbdbd;
+
+    font-size: 16px;
+
+    margin-bottom: 30px;
+}
+
+
+/* ================================================== */
+/* CARD PRINCIPAL */
+/* ================================================== */
+
+.cadastrar-marca-card {
+
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* ================================================== */
+/* FORMULÁRIO */
+/* ================================================== */
+
+.formulario-marca {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: left;
+}
+
+
+/* ================================================== */
+/* CAMPO */
+/* ================================================== */
+
+.campo-marca {
+
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+/* ================================================== */
+/* LABEL */
+/* ================================================== */
+
+.campo-marca label {
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+
+/* ================================================== */
+/* INPUT */
+/* ================================================== */
+
+.campo-marca input {
+
+    width: 100%;
+
+    height: 50px;
+
+    box-sizing: border-box;
+
+    background: #1b1b1b;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    padding: 0 15px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: .3s;
+}
+
+
+/* ================================================== */
+/* PLACEHOLDER */
+/* ================================================== */
+
+.campo-marca input::placeholder {
+
+    color: #bdbdbd;
+}
+
+
+/* ================================================== */
+/* INPUT FOCADO */
+/* ================================================== */
+
+.campo-marca input:focus {
+
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 101, 192, 0.20);
+}
+
+
+/* ================================================== */
+/* BOTÃO CADASTRAR */
+/* ================================================== */
+
+.formulario-marca button {
+
+    width: 100%;
+
+    height: 50px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+
+/* ================================================== */
+/* HOVER BOTÃO */
+/* ================================================== */
+
+.formulario-marca button:hover {
+
+    background: #1976d2;
+
+    border-color: #1976d2;
+}
+
+
+/* ================================================== */
+/* BOTÃO DESABILITADO */
+/* ================================================== */
+
+.formulario-marca button:disabled {
+
+    background: #555;
+
+    border-color: #555;
+
+    color: #999;
+
+    cursor: not-allowed;
+
+    opacity: .7;
+}
+
+
+/* ================================================== */
+/* MENSAGENS */
+/* ================================================== */
+
+.marca-message {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 12px;
+
+    margin-top: 20px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+}
+
+
+/* ================================================== */
+/* SUCESSO */
+/* ================================================== */
+
+.marca-message.success {
+
+    background: rgba(21, 101, 192, .18);
+
+    border: 1px solid #1565c0;
+
+    color: #ffffff;
+}
+
+
+/* ================================================== */
+/* ERRO */
+/* ================================================== */
+
+.marca-message.error {
+
+    background: rgba(185, 28, 28, .18);
+
+    border: 1px solid #b91c1c;
+
+    color: #fca5a5;
+}
+
+
+/* ================================================== */
+/* ÍCONE DA MENSAGEM */
+/* ================================================== */
+
+.marca-message strong {
+
+    font-size: 18px;
+}
+
+
+/* ================================================== */
+/* BOTÃO VOLTAR */
+/* ================================================== */
+
+.botao-voltar {
+
+    display: block;
+
+    margin: 25px auto 0 auto;
+
+    padding: 12px 30px;
+
+    background: #2a2a2a;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    color: #bdbdbd;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+
+/* ================================================== */
+/* HOVER BOTÃO VOLTAR */
+/* ================================================== */
+
+.botao-voltar:hover {
+
+    border-color: #1565c0;
+
+    color: #ffffff;
+
+    background: #1b1b1b;
+}
+
+
+/* ================================================== */
+/* RESPONSIVIDADE */
+/* ================================================== */
+
+@media (max-width: 750px) {
+
+    .cadastrar-marca-container {
+
+        width: 90%;
+
+        padding: 30px;
+
+    }
+
+}
+
+
+/* ================================================== */
+/* CELULAR */
+/* ================================================== */
+
+@media (max-width: 500px) {
+
+    .cadastrar-marca-container {
+
+        width: 95%;
+
+        padding: 20px;
+
+        margin: 20px auto;
+
+    }
+
+
+    .cadastrar-marca-card h1 {
+
+        font-size: 24px;
+
+    }
+
+
+    .cadastrar-marca-descricao {
+
+        font-size: 14px;
+
+    }
+
+
+    .campo-marca input {
+
+        height: 48px;
+
+    }
+
+
+    .formulario-marca button {
+
+        height: 50px;
+
+    }
+
+}

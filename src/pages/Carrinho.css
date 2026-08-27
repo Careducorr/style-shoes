@@ -1,0 +1,546 @@
+/* ==================================================
+   CONTAINER PRINCIPAL
+================================================== */
+
+.carrinho-container {
+
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    justify-content: center;
+
+    background: #1e1e1e;
+
+    padding: 40px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   CARD PRINCIPAL
+================================================== */
+
+.carrinho-card {
+
+    width: 600px;
+
+    background: #2a2a2a;
+
+    padding: 40px;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 20px rgba(0, 0, 0, .4);
+
+    text-align: center;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TÍTULO
+================================================== */
+
+.carrinho-card h2 {
+
+    color: #fff;
+
+    font-size: 24px;
+
+    margin: 0 0 25px;
+}
+
+
+/* ==================================================
+   MENSAGEM DO CARRINHO VAZIO
+================================================== */
+
+.carrinho-card > p {
+
+    color: #bdbdbd;
+
+    font-size: 16px;
+
+    margin-bottom: 25px;
+}
+
+
+/* ==================================================
+   CADA PRODUTO DO CARRINHO
+================================================== */
+
+.carrinho-item {
+
+    background: #1b1b1b;
+
+    padding: 20px;
+
+    margin-top: 15px;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 0 10px rgba(0, 0, 0, .3);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    text-align: left;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   IMAGEM
+================================================== */
+
+.carrinho-item img {
+
+    width: 110px;
+    height: 110px;
+
+    object-fit: contain;
+
+    background: #fff;
+
+    padding: 10px;
+
+    border-radius: 8px;
+
+    flex-shrink: 0;
+}
+
+
+/* ==================================================
+   INFORMAÇÕES DO PRODUTO
+================================================== */
+
+.carrinho-info {
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+/* ==================================================
+   NOME DO PRODUTO
+================================================== */
+
+.carrinho-item h3 {
+
+    color: #fff;
+
+    font-size: 18px;
+
+    margin: 0 0 10px;
+}
+
+
+/* ==================================================
+   INFORMAÇÕES
+================================================== */
+
+.carrinho-item p {
+
+    color: #bdbdbd;
+
+    font-size: 14px;
+
+    margin: 5px 0;
+}
+
+
+/* ==================================================
+   PREÇO UNITÁRIO
+================================================== */
+
+.carrinho-item p:nth-of-type(4) {
+
+    color: white;
+
+}
+
+
+/* ==================================================
+   TOTAL DO ITEM
+================================================== */
+
+.carrinho-item .item-total {
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    margin-top: 10px;
+}
+
+
+/* ==================================================
+   BOTÃO REMOVER
+================================================== */
+
+.remover-item {
+
+    width: 120px;
+
+    height: 35px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #fff;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+
+    flex-shrink: 0;
+}
+
+
+/* ==================================================
+   HOVER REMOVER
+================================================== */
+
+.remover-item:hover {
+
+    background: #1976d2;
+
+    border-color: #1976d2;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 4px 12px rgba(21, 101, 192, .25);
+}
+
+
+/* ==================================================
+   ACTIVE REMOVER
+================================================== */
+
+.remover-item:active {
+
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   TOTAL DO CARRINHO
+================================================== */
+
+.carrinho-total {
+
+    margin-top: 30px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #444;
+}
+
+
+/* ==================================================
+   VALOR TOTAL
+================================================== */
+
+.carrinho-total h2 {
+
+    color: white;
+
+    font-size: 24px;
+
+    margin: 0;
+}
+
+
+/* ==================================================
+   BOTÕES INFERIORES
+================================================== */
+
+.continuar-comprando,
+.finalizar-compra {
+
+    width: 100%;
+
+    height: 50px;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    color: #fff;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+
+    margin-top: 15px;
+}
+
+
+/* ==================================================
+   ADICIONAR MAIS PRODUTOS
+================================================== */
+
+.continuar-comprando {
+
+    background: #444;
+}
+
+
+.continuar-comprando:hover {
+
+    background: #555;
+
+    border-color: #555;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==================================================
+   FINALIZAR COMPRA
+================================================== */
+
+.finalizar-compra {
+
+    background: #1565c0;
+
+    border-color: #1565c0;
+}
+
+
+.finalizar-compra:hover {
+
+    background: #1976d2;
+
+    border-color: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(21, 101, 192, .25);
+}
+
+
+/* ==================================================
+   ACTIVE DOS BOTÕES
+================================================== */
+
+.continuar-comprando:active,
+.finalizar-compra:active {
+
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   BOTÃO DO CARRINHO VAZIO
+================================================== */
+
+.carrinho-card > button {
+
+    width: 100%;
+
+    height: 50px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #fff;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* ==================================================
+   HOVER BOTÃO CARRINHO VAZIO
+================================================== */
+
+.carrinho-card > button:hover {
+
+    background: #1976d2;
+
+    border-color: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(21, 101, 192, .25);
+}
+
+
+/* ==================================================
+   ACTIVE
+================================================== */
+
+.carrinho-card > button:active {
+
+    transform: translateY(0);
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE - TABLET
+================================================== */
+
+@media (max-width: 700px) {
+
+    .carrinho-container {
+
+        padding: 20px;
+    }
+
+
+    .carrinho-card {
+
+        width: 100%;
+
+        padding: 25px;
+    }
+
+
+    .carrinho-item {
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+
+    .carrinho-info {
+
+        width: 100%;
+    }
+
+
+    .remover-item {
+
+        width: 100%;
+    }
+
+}
+
+
+/* ==================================================
+   RESPONSIVIDADE - CELULAR
+================================================== */
+
+@media (max-width: 500px) {
+
+    .carrinho-container {
+
+        padding: 15px;
+    }
+
+
+    .carrinho-card {
+
+        padding: 20px;
+
+        border-radius: 10px;
+    }
+
+
+    .carrinho-card h2 {
+
+        font-size: 22px;
+    }
+
+
+    .carrinho-card > p {
+
+        font-size: 14px;
+    }
+
+
+    .carrinho-item {
+
+        padding: 15px;
+
+        gap: 15px;
+    }
+
+
+    .carrinho-item img {
+
+        width: 100px;
+
+        height: 100px;
+    }
+
+
+    .carrinho-item h3 {
+
+        font-size: 16px;
+    }
+
+
+    .carrinho-item p {
+
+        font-size: 13px;
+    }
+
+
+    .carrinho-total h2 {
+
+        font-size: 22px;
+    }
+
+
+    .continuar-comprando,
+    .finalizar-compra,
+    .carrinho-card > button {
+
+        height: 48px;
+
+        font-size: 15px;
+    }
+
+}

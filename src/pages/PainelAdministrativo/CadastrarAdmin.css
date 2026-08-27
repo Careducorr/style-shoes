@@ -1,0 +1,520 @@
+.botao-voltar {
+    position: absolute;
+    left: 25px;
+
+    z-index: 100;
+}
+
+/* ==================================================
+   CONTAINER PRINCIPAL
+================================================== */
+
+.register-container {
+    position: relative;
+
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #1e1e1e;
+
+    padding: 40px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   CARD DO CADASTRO
+================================================== */
+
+.register-card {
+    width: 500px;
+
+    background-color: #2a2a2a;
+
+    padding: 45px;
+
+    border: 1px solid #444;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.4);
+
+    box-sizing: border-box;
+}
+
+
+/* ==================================================
+   TÍTULO
+================================================== */
+
+.register-card h1 {
+    color: #ffffff;
+
+    text-align: center;
+
+    font-size: 32px;
+
+    margin: 0 0 10px;
+}
+
+
+/* ==================================================
+   TEXTO AUXILIAR
+================================================== */
+
+.register-card p {
+    color: #bdbdbd;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+
+/* ==================================================
+   FORMULÁRIO
+================================================== */
+
+.register-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+
+/* ==================================================
+   CAMPOS
+================================================== */
+
+.register-form input {
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 15px;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    background-color: #1b1b1b;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 16px;
+
+    outline: none;
+
+    box-sizing: border-box;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+
+/* ==================================================
+   FOCO DOS CAMPOS
+================================================== */
+
+.register-form input:focus {
+    border-color: #1565c0;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 101, 192, 0.20);
+}
+
+
+/* ==================================================
+   PLACEHOLDER
+================================================== */
+
+.register-form input::placeholder {
+    color: #888;
+
+    opacity: 0.8;
+}
+
+
+/* ==================================================
+   BOTÃO CADASTRAR
+================================================== */
+
+.register-form > button {
+    width: 100%;
+
+    height: 52px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background-color: #1565c0;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* ==================================================
+   HOVER BOTÃO
+================================================== */
+
+.register-form > button:hover {
+    background-color: #1976d2;
+
+    border-color: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(21, 101, 192, 0.25);
+}
+
+
+/* ==================================================
+   ACTIVE BOTÃO
+================================================== */
+
+.register-form > button:active {
+    transform: translateY(0);
+
+    box-shadow: none;
+}
+
+
+/* ==================================================
+   BOTÃO DESABILITADO
+================================================== */
+
+.register-form > button:disabled {
+    background-color: #555;
+
+    border-color: #555;
+
+    color: #999;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+
+    opacity: 0.7;
+}
+
+
+/* ==================================================
+   LINK PARA LOGIN
+================================================== */
+
+.register-card span {
+    display: block;
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #ffffff;
+
+    font-size: 15px;
+}
+
+
+.register-card a {
+    color: #1565c0;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: color 0.2s ease;
+}
+
+
+.register-card a:hover {
+    color: #1976d2;
+
+    text-decoration: underline;
+}
+
+
+/* ==================================================
+   CAMPO DE SENHA
+================================================== */
+
+.password-container {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    width: 100%;
+}
+
+
+.password-container input {
+    width: 100%;
+
+    padding-right: 50px;
+}
+
+
+/* ==================================================
+   BOTÃO MOSTRAR SENHA
+================================================== */
+
+.password-container .show-password {
+    position: absolute;
+
+    right: 12px;
+
+    width: auto;
+
+    height: auto;
+
+    padding: 5px;
+
+    margin: 0;
+
+    background: transparent !important;
+
+    border: none !important;
+
+    color: #aaa;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow: none !important;
+
+    transform: none !important;
+
+    transition:
+        color 0.2s ease,
+        opacity 0.2s ease;
+}
+
+
+.password-container .show-password:hover {
+    background: transparent !important;
+
+    color: #1565c0;
+
+    border: none !important;
+
+    box-shadow: none !important;
+
+    transform: none !important;
+}
+
+
+.password-container .show-password:active {
+    transform: none !important;
+
+    box-shadow: none !important;
+}
+
+
+/* ==================================================
+   MENSAGEM
+================================================== */
+
+.register-message {
+    position: fixed;
+
+    top: 30px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 9999;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ==================================================
+   MENSAGEM DE SUCESSO
+================================================== */
+
+.register-message.sucesso {
+    background: #2a2a2a;
+
+    border: 1px solid #1565c0;
+
+    color: #ffffff;
+}
+
+
+/* ==================================================
+   MENSAGEM DE ERRO
+================================================== */
+
+.register-message.erro {
+    background: #2a2a2a;
+
+    border: 1px solid #b91c1c;
+
+    color: #fca5a5;
+}
+
+
+/* ==================================================
+   AUTOFILL DO NAVEGADOR
+================================================== */
+
+.register-form input:-webkit-autofill,
+.register-form input:-webkit-autofill:hover,
+.register-form input:-webkit-autofill:focus,
+.register-form input:-webkit-autofill:active {
+
+    -webkit-box-shadow:
+        0 0 0 1000px #1b1b1b inset !important;
+
+    -webkit-text-fill-color: #ffffff !important;
+
+    caret-color: #ffffff;
+
+    transition:
+        background-color 9999s ease-in-out 0s;
+}
+
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 700px) {
+
+    .register-container {
+        padding: 30px 20px;
+    }
+
+
+    .register-card {
+        width: 100%;
+
+        max-width: 500px;
+
+        padding: 35px 25px;
+    }
+
+
+    .register-card h1 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* ==================================================
+   CELULAR
+================================================== */
+
+@media (max-width: 500px) {
+
+    .register-container {
+        min-height: calc(100vh - 60px);
+
+        padding: 30px 15px;
+    }
+
+
+    .register-card {
+        width: 100%;
+
+        padding: 30px 20px;
+
+        border-radius: 12px;
+    }
+
+
+    .register-card h1 {
+        font-size: 24px;
+    }
+
+
+    .register-form {
+        gap: 16px;
+    }
+
+
+    .register-form input {
+        height: 48px;
+
+        font-size: 15px;
+    }
+
+
+    .register-form > button {
+        height: 50px;
+
+        font-size: 16px;
+    }
+
+
+    .register-message {
+        top: 20px;
+
+        width: 90%;
+
+        padding: 11px 15px;
+
+        font-size: 14px;
+
+        white-space: normal;
+
+        text-align: center;
+    }
+
+}

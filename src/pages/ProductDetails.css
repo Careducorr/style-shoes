@@ -1,0 +1,813 @@
+/* ==========================================
+   CONTAINER PRINCIPAL
+========================================== */
+
+.product-details {
+
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 50px;
+
+    padding: 40px;
+
+    background: #1e1e1e;
+
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   GALERIA DA FOTO
+========================================== */
+
+.product-image-container {
+
+    position: relative;
+
+    width: 390px;
+    height: 390px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* ==========================================
+   IMAGEM
+========================================== */
+
+.product-image-container img {
+
+    width: 350px;
+    height: 350px;
+
+    object-fit: contain;
+
+    background: #fff;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 0 20px rgba(0, 0, 0, .3);
+}
+
+
+/* ==========================================
+   SETAS DAS FOTOS
+========================================== */
+
+.photo-arrow {
+
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 45px !important;
+    height: 45px !important;
+
+    padding: 0;
+
+    border: none !important;
+
+    border-radius: 50% !important;
+
+    background: #1565c0;
+
+    color: #fff;
+
+    font-size: 24px !important;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    z-index: 2;
+
+    transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* ==========================================
+   SETA ESQUERDA
+========================================== */
+
+.photo-arrow.left {
+    left: 0;
+}
+
+
+/* ==========================================
+   SETA DIREITA
+========================================== */
+
+.photo-arrow.right {
+    right: 0;
+}
+
+
+/* ==========================================
+   HOVER SETAS
+========================================== */
+
+.photo-arrow:hover:not(:disabled) {
+
+    background: #1976d2;
+
+    transform:
+        translateY(-50%)
+        scale(1.08);
+
+    box-shadow:
+        0 5px 15px rgba(21, 101, 192, .25);
+}
+
+
+/* ==========================================
+   SETA DESABILITADA
+========================================== */
+
+.photo-arrow:disabled {
+
+    visibility: hidden;
+}
+
+
+/* ==========================================
+   CARD DAS INFORMAÇÕES
+========================================== */
+
+.product-details-content {
+
+    width: 450px;
+
+    background: #2a2a2a;
+
+    padding: 40px;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 20px rgba(0, 0, 0, .4);
+
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   NOME DO PRODUTO
+========================================== */
+
+.product-details h1 {
+
+    color: #fff;
+
+    font-size: 22px;
+
+    margin: 0 0 20px;
+}
+
+
+/* ==========================================
+   DESCRIÇÃO
+========================================== */
+
+.product-details-content > p {
+
+    color: #bdbdbd;
+
+    max-width: 500px;
+
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   PREÇO
+========================================== */
+
+.product-details .price {
+
+    color: white;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+}
+
+
+/* ==========================================
+   TAMANHO
+========================================== */
+
+.product-sizes {
+
+    margin-bottom: 25px;
+}
+
+
+.product-sizes h3 {
+
+    color: #fff;
+
+    margin-bottom: 12px;
+}
+
+
+/* ==========================================
+   CONTAINER DOS TAMANHOS
+========================================== */
+
+.sizes {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+
+/* ==========================================
+   BOTÃO DE TAMANHO
+========================================== */
+
+.sizes button {
+
+    width: 5%;
+
+    min-width: 40px;
+
+    height: 42px;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    background: #444;
+
+    color: #fff;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* ==========================================
+   HOVER TAMANHO
+========================================== */
+
+.sizes button:hover:not(:disabled) {
+
+    background: #1565c0;
+
+    border-color: #1565c0;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================
+   TAMANHO SELECIONADO
+========================================== */
+
+.sizes button.selected {
+
+    background: #1565c0;
+
+    border-color: #1565c0;
+
+    color: #fff;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 101, 192, .35);
+}
+
+
+/* ==========================================
+   TAMANHO SEM ESTOQUE
+========================================== */
+
+.sizes button:disabled {
+
+    background: #1b1b1b;
+
+    border-color: #333;
+
+    color: #666;
+
+    cursor: not-allowed;
+
+    text-decoration: line-through;
+}
+
+
+/* ==========================================
+   CORES
+========================================== */
+
+.product-colors {
+
+    margin-bottom: 25px;
+}
+
+
+.product-colors h3 {
+
+    color: #fff;
+
+    margin-bottom: 12px;
+}
+
+
+.colors {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+
+/* ==========================================
+   BOTÃO DA COR
+========================================== */
+
+.color-button {
+
+    width: auto !important;
+
+    min-width: 50px;
+
+    height: 42px !important;
+
+    padding: 0 15px;
+
+    border: 1px solid #444 !important;
+
+    border-radius: 8px !important;
+
+    background: #444 !important;
+
+    color: #fff;
+
+    font-size: 12px !important;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* ==========================================
+   HOVER COR
+========================================== */
+
+.color-button:hover {
+
+    background: #1565c0 !important;
+
+    border-color: #1565c0 !important;
+
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================
+   COR SELECIONADA
+========================================== */
+
+.color-button.selected {
+
+    background: #1565c0 !important;
+
+    border-color: #1565c0 !important;
+
+    box-shadow:
+        0 0 0 2px rgba(21, 101, 192, .35);
+}
+
+
+/* ==========================================
+   ESTOQUE
+========================================== */
+
+.product-stock {
+
+    color: #bdbdbd;
+
+    margin-bottom: 20px;
+}
+
+
+/* ==========================================
+   QUANTIDADE
+========================================== */
+
+.quantity-container {
+
+    margin-bottom: 20px;
+}
+
+
+.quantity-container h3 {
+
+    color: #fff;
+
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   CONTROLE DE QUANTIDADE
+========================================== */
+
+.quantity-control {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+/* ==========================================
+   BOTÕES + E -
+========================================== */
+
+.quantity-control button {
+
+    width: 40px !important;
+    height: 40px !important;
+
+    border: 1px solid #444;
+
+    border-radius: 8px;
+
+    background: #444;
+
+    color: #fff;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        border-color .2s ease;
+}
+
+
+/* ==========================================
+   HOVER QUANTIDADE
+========================================== */
+
+.quantity-control button:hover:not(:disabled) {
+
+    background: #1565c0;
+
+    border-color: #1565c0;
+}
+
+
+/* ==========================================
+   BOTÃO QUANTIDADE DESABILITADO
+========================================== */
+
+.quantity-control button:disabled {
+
+    background: #1b1b1b;
+
+    border-color: #333;
+
+    color: #666;
+
+    cursor: not-allowed;
+}
+
+
+/* ==========================================
+   NÚMERO DA QUANTIDADE
+========================================== */
+
+.quantity-control span {
+
+    min-width: 30px;
+
+    text-align: center;
+
+    color: #fff;
+
+    font-size: 18px;
+
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   MENSAGEM DO CARRINHO
+========================================== */
+
+.cart-message {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+
+/* ==========================================
+   MENSAGEM DE SUCESSO
+========================================== */
+
+.cart-message.success {
+
+    color: #66bb6a;
+}
+
+
+/* ==========================================
+   MENSAGEM DE ERRO
+========================================== */
+
+.cart-message.error {
+
+    color: #ef5350;
+}
+
+
+/* ==========================================
+   ÍCONE DA MENSAGEM
+========================================== */
+
+.cart-message strong {
+
+    font-size: 18px;
+
+    margin-right: 6px;
+}
+
+
+/* ==========================================
+   BOTÕES PRINCIPAIS
+========================================== */
+
+.product-buttons {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+
+.product-buttons button {
+
+    width: 100%;
+
+    height: 50px;
+
+    border: 1px solid #1565c0;
+
+    border-radius: 8px;
+
+    background: #1565c0;
+
+    color: #fff;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
+}
+
+
+/* ==========================================
+   HOVER BOTÕES PRINCIPAIS
+========================================== */
+
+.product-buttons button:hover:not(:disabled) {
+
+    background: #1976d2;
+
+    border-color: #1976d2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 15px rgba(21, 101, 192, .25);
+}
+
+
+/* ==========================================
+   BOTÃO SECUNDÁRIO
+========================================== */
+
+.product-buttons button:last-child {
+
+    background: #444;
+
+    border-color: #444;
+}
+
+
+.product-buttons button:last-child:hover:not(:disabled) {
+
+    background: #555;
+
+    border-color: #555;
+}
+
+
+/* ==========================================
+   BOTÕES DESABILITADOS
+========================================== */
+
+.product-buttons button:disabled {
+
+    background: #555;
+
+    border-color: #555;
+
+    color: #999;
+
+    cursor: not-allowed;
+
+    opacity: .6;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+
+/* ==========================================
+   BOTÃO ADICIONAR MAIS
+========================================== */
+
+.add-more-button {
+
+    background: #444 !important;
+
+    border-color: #444 !important;
+}
+
+
+.add-more-button:hover:not(:disabled) {
+
+    background: #555 !important;
+
+    border-color: #555 !important;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 900px) {
+
+    .product-details {
+
+        flex-direction: column;
+
+        gap: 30px;
+
+        padding: 30px 20px;
+    }
+
+
+    .product-details-content {
+
+        width: 100%;
+
+        max-width: 450px;
+    }
+
+}
+
+
+/* ==========================================
+   CELULAR
+========================================== */
+
+@media (max-width: 500px) {
+
+    .product-details {
+
+        padding: 25px 15px;
+    }
+
+
+    .product-image-container {
+
+        width: 100%;
+
+        height: 330px;
+    }
+
+
+    .product-image-container img {
+
+        width: 280px;
+
+        height: 280px;
+    }
+
+
+    .photo-arrow.left {
+
+        left: 5px;
+    }
+
+
+    .photo-arrow.right {
+
+        right: 5px;
+    }
+
+
+    .product-details-content {
+
+        padding: 25px;
+
+        border-radius: 10px;
+    }
+
+
+    .product-details h1 {
+
+        font-size: 24px;
+    }
+
+
+    .product-details .price {
+
+        font-size: 22px;
+    }
+
+
+    .sizes button {
+
+        min-width: 50px;
+
+        width: auto;
+    }
+
+
+    .color-button {
+
+        min-width: 70px;
+    }
+
+}

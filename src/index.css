@@ -1,0 +1,47 @@
+/* ==================================================
+   FUNDO PADRÃO DA APLICAÇÃO
+================================================== */
+
+html,
+body,
+#root {
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+
+    background-color: #1e1e1e;
+
+    color: #ffffff;
+}
+
+
+body {
+    min-height: 100vh;
+}
+
+
+#root {
+    min-height: 100vh;
+}
+
+
+/* ==================================================
+   AUTOFILL DO NAVEGADOR
+================================================== */
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+
+    -webkit-text-fill-color: #ffffff;
+
+    -webkit-box-shadow:
+        0 0 0 1000px #1b1b1b inset;
+
+    box-shadow:
+        0 0 0 1000px #1b1b1b inset;
+
+    transition:
+        background-color 5000s ease-in-out 0s;
+}

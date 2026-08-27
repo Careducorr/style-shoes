@@ -1,0 +1,35 @@
+/* ==================================================
+   BOTÃO VOLTAR
+================================================== */
+
+.botao-voltar {
+
+    display: block;
+
+    padding: 12px 30px;
+
+    background: transparent;
+
+    border: 1px solid var(--borda);
+
+    border-radius: 8px;
+
+    color: var(--texto-secundario);
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+
+.botao-voltar:hover {
+
+    border-color: var(--azul);
+
+    color: var(--azul);
+
+}

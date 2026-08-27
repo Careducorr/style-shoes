@@ -1,0 +1,302 @@
+/* ================================================== */
+/* CABEÇALHO DO MENU */
+/* ================================================== */
+
+.cabecalho-menu-produtos {
+
+    position: relative;
+
+    width: 100%;
+
+    min-height: 100px;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+
+/* ================================================== */
+/* TÍTULO */
+/* ================================================== */
+
+.titulo-menu-produtos {
+
+    position: absolute;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    margin: 0;
+
+    font-size: 32px;
+
+    line-height: 1.2;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    color: #ffffff;
+
+    white-space: nowrap;
+
+}
+
+
+/* ================================================== */
+/* MENU DE PRODUTOS */
+/* ================================================== */
+
+.produtos-menu {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+
+}
+
+
+/* ================================================== */
+/* OPÇÕES */
+/* ================================================== */
+
+.produto-opcao {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 200px;
+
+    padding: 25px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #444;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    color: #ffffff;
+
+    background: #2a2a2a;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    transition:
+        transform .2s ease,
+        box-shadow .2s ease,
+        border-color .2s ease,
+        background-color .2s ease;
+
+}
+
+
+/* ================================================== */
+/* HOVER */
+/* ================================================== */
+
+.produto-opcao:hover {
+
+    transform: translateY(-5px);
+
+    background: #303030;
+
+    border-color: #1565c0;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, .35);
+
+}
+
+
+/* ================================================== */
+/* OPÇÃO ATIVA */
+/* ================================================== */
+
+.produto-opcao-ativa {
+
+    border: 2px solid #1565c0;
+
+    background: #2a2a2a;
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 20px rgba(21, 101, 192, .20);
+
+}
+
+
+/* ================================================== */
+/* ÍCONE */
+/* ================================================== */
+
+.produto-icone {
+
+    font-size: 40px;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ================================================== */
+/* TÍTULO DA OPÇÃO */
+/* ================================================== */
+
+.produto-titulo {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+    color: #ffffff;
+
+}
+
+
+/* ================================================== */
+/* DESCRIÇÃO */
+/* ================================================== */
+
+.produto-descricao {
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    color: #bdbdbd;
+
+}
+
+
+/* ================================================== */
+/* CONTEÚDO */
+/* ================================================== */
+
+.produtos-conteudo {
+
+    width: 100%;
+
+}
+
+
+/* ================================================== */
+/* TABLET */
+/* ================================================== */
+
+@media (max-width: 1000px) {
+
+    .produtos-menu {
+
+        width: 92%;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+
+    }
+
+}
+
+
+/* ================================================== */
+/* CELULAR */
+/* ================================================== */
+
+@media (max-width: 600px) {
+
+    .cabecalho-menu-produtos {
+
+        min-height: auto;
+
+        padding: 20px 0;
+
+    }
+
+
+    .titulo-menu-produtos {
+
+        position: static;
+
+        transform: none;
+
+        width: 100%;
+
+        font-size: 26px;
+
+        line-height: 1.2;
+
+        white-space: normal;
+
+        text-align: center;
+
+    }
+
+
+    .produtos-menu {
+
+        width: 95%;
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+    }
+
+
+    .produto-opcao {
+
+        min-height: 170px;
+
+        padding: 20px;
+
+    }
+
+
+    .produto-icone {
+
+        font-size: 35px;
+
+        margin-bottom: 12px;
+
+    }
+
+
+    .produto-titulo {
+
+        font-size: 19px;
+
+    }
+
+
+    .produto-descricao {
+
+        font-size: 14px;
+
+    }
+
+}
