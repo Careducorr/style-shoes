@@ -36,10 +36,11 @@ function Produtos() {
     }
 
 
-    document.addEventListener(
-      "keydown",
-      fecharComEsc
-    );
+    if(menuPesquisaAberto) {
+
+       document.addEventListener("keydown",fecharComEsc);
+
+    }
 
 
     return () => {
@@ -51,7 +52,7 @@ function Produtos() {
 
     };
 
-  }, []);
+  }, [menuPesquisaAberto]);
 
 
   // ==================================================
@@ -147,20 +148,14 @@ function Produtos() {
           className="botao-pesquisa"
           type="button"
           onClick={
-            menuPesquisaAberto
-              ? fecharMenuPesquisa
-              : abrirMenuPesquisa
+            menuPesquisaAberto ? fecharMenuPesquisa : abrirMenuPesquisa
           }
-          aria-label={
-            menuPesquisaAberto
-              ? "Fechar pesquisa"
-              : "Abrir pesquisa"
+
+          aria-label={ menuPesquisaAberto ? "Fechar pesquisa" : "Abrir pesquisa"
           }
         >
 
-          {menuPesquisaAberto
-            ? <X size={22} />
-            : <Search size={22} />
+          {menuPesquisaAberto ? <X size={22} /> : <Search size={22} />
           }
 
         </button>
@@ -186,13 +181,7 @@ function Produtos() {
           MENU LATERAL
       ================================================== */}
 
-      <aside
-        className={`menu-pesquisa ${
-          menuPesquisaAberto
-            ? "aberto"
-            : ""
-        }`}
-      >
+      <aside className={`menu-pesquisa ${ menuPesquisaAberto ? "aberto" : "" }`}>
 
 
         {/* ==================================================
@@ -206,11 +195,7 @@ function Produtos() {
           </h2>
 
 
-          <button
-            type="button"
-            onClick={fecharMenuPesquisa}
-            aria-label="Fechar pesquisa"
-          >
+          <button type="button" onClick={fecharMenuPesquisa} aria-label="Fechar pesquisa">
 
             <X size={22} />
 
